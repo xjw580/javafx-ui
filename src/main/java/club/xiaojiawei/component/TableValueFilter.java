@@ -142,6 +142,8 @@ public class TableValueFilter<S, T> extends AbstractTableFilter<S, T> {
                             rootHBox.setSpacing(5);
                             rootHBox.setAlignment(Pos.CENTER);
                             this.setGraphic(rootHBox);
+                        } else {
+                            setGraphic(null);
                         }
                     }
                 };
