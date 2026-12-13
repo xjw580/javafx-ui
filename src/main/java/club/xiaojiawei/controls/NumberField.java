@@ -10,6 +10,8 @@ import javafx.beans.property.BooleanProperty;
 import javafx.beans.property.DoubleProperty;
 import javafx.beans.property.SimpleBooleanProperty;
 import javafx.beans.property.SimpleDoubleProperty;
+import javafx.beans.property.SimpleStringProperty;
+import javafx.beans.property.StringProperty;
 import javafx.event.ActionEvent;
 import javafx.geometry.Bounds;
 import javafx.scene.control.TextFormatter;
@@ -52,6 +54,8 @@ public class NumberField extends IconTextField {
      */
     private int decimalCount = 0;
 
+    private final StringProperty unit = new SimpleStringProperty(this, "unit", "");
+
     private double step = 1D;
 
     private boolean stepConfigured;
@@ -77,6 +81,27 @@ public class NumberField extends IconTextField {
     private NumberSelector numberSelector;
     private boolean isUpdating = false;
     private Integer pendingScrollValue;
+
+    /**
+     * 数值右侧显示的单位，不计入文本内容。
+     */
+    public StringProperty unitProperty() {
+        return unit;
+    }
+
+    /**
+     * 获取当前单位。
+     */
+    public String getUnit() {
+        return unit.get();
+    }
+
+    /**
+     * 设置单位，传入空字符串时隐藏。
+     */
+    public void setUnit(String unit) {
+        this.unit.set(unit);
+    }
 
     public int getDecimalCount() {
         return decimalCount;
@@ -172,17 +197,11 @@ public class NumberField extends IconTextField {
 
     public NumberField() {
         setTextFormatter(new TextFormatter<>(change -> {
-            if (getText() == null) {
-                return change;
-            }
-            String text = getText().substring(0, change.getRangeStart()) + change.getText() + getText().substring(change.getRangeEnd());
+            String text = change.getControlNewText();
             if (decimalCount > 0
                 && text.matches("^-?\\d*(\\.\\d{0," + decimalCount + "})?$")
                 && isInTheInterval(text)
             ) {
-                if (text.matches("-0+")) {
-                    return null;
-                }
                 return change;
             } else if (decimalCount <= 0
                        && text.matches("^-?\\d*$")
@@ -350,7 +369,7 @@ public class NumberField extends IconTextField {
      * @param playTransition 是否播放数值增加动画（注意：value值过大时动画时间很长，(value * Math.pow(10, decimalCount))不要超过500太多）
      */
     public void increment(double value, boolean playTransition) {
-        if (!isEditable()) {
+        if (!isEditable() || "-".equals(getText())) {
             return;
         }
         if (playTransition) {
@@ -378,7 +397,7 @@ public class NumberField extends IconTextField {
         String text = new BigDecimal(formatText(getText()))
                 .add(BigDecimal.valueOf(value))
                 .setScale(decimalCount, RoundingMode.DOWN)
-                .toString();
+                .toPlainString();
         setText(text);
         end();
     }

@@ -29,6 +29,12 @@
             <NumberField styleClass="text-field-ui" decimalCount="1" promptText="小数数量=1"/>
             <NumberField styleClass="text-field-ui" decimalCount="2" promptText="小数数量=2"/>
         </VBox>
+        <Label text="单位后缀（unit）" styleClass="title-three"/>
+        <HBox spacing="15">
+            <NumberField unit="px" decimalCount="2" step="0.5" text="-0.25" prefWidth="140"/>
+            <NumberField unit="\%" decimalCount="2" step="1" text="85.00" prefWidth="140"/>
+            <NumberField unit="°" decimalCount="1" text="15.0" hideIcon="true" prefWidth="100"/>
+        </HBox>
         <Label text="step属性设置按钮和方向键的增减步长" styleClass="title-three"/>
         <VBox styleClass="hv-box" alignment="CENTER_LEFT">
             <NumberField styleClass="text-field-ui" step="5" promptText="每次增减5"/>

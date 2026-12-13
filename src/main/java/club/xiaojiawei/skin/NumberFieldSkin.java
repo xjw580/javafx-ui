@@ -1,7 +1,9 @@
 package club.xiaojiawei.skin;
 
 import club.xiaojiawei.controls.NumberField;
+import javafx.geometry.Insets;
 import javafx.scene.control.Button;
+import javafx.scene.control.Label;
 import javafx.scene.paint.Paint;
 
 /**
@@ -21,6 +23,15 @@ public class NumberFieldSkin extends IconTextFieldSkin {
         addBtn.setOnAction(actionEvent -> numberField.increment());
 
         addTipButton(subBtn, addBtn);
+
+        Label unit = new Label();
+        unit.getStyleClass().add("number-field-unit");
+        unit.setPadding(new Insets(0, 5, 0, 5));
+        unit.setMouseTransparent(true);
+        unit.textProperty().bind(numberField.unitProperty());
+        unit.visibleProperty().bind(unit.textProperty().isNotEmpty());
+        unit.managedProperty().bind(unit.visibleProperty());
+        setSuffix(unit);
     }
 
 }

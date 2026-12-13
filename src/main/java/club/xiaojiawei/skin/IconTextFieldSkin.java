@@ -24,6 +24,8 @@ public class IconTextFieldSkin extends TextFieldSkin {
 
     private final HBox nodePane = new HBox();
 
+    private Node suffix;
+
     private final boolean placeholder;
 
     private final BooleanProperty hideIcon = new SimpleBooleanProperty(false);
@@ -58,15 +60,28 @@ public class IconTextFieldSkin extends TextFieldSkin {
         getChildren().add(nodePane);
     }
 
+    protected void setSuffix(Node node) {
+        if (suffix != null) getChildren().remove(suffix);
+        suffix = node;
+        if (node != null) getChildren().add(node);
+        getSkinnable().requestLayout();
+    }
+
+    private double suffixWidth() {
+        return suffix != null && suffix.isManaged() ? snapSizeX(suffix.prefWidth(-1)) : 0;
+    }
+
     private double iconWidth() {
-        return isHideIcon() ? 0 : snapSizeX(nodePane.prefWidth(-1));
+        return suffixWidth() + (isHideIcon() ? 0 : snapSizeX(nodePane.prefWidth(-1)));
     }
 
     @Override
     protected void layoutChildren(double x, double y, double width, double height) {
         double iconWidth = Math.min(width, iconWidth());
         super.layoutChildren(x, y, Math.max(0, width - (placeholder ? iconWidth : 0)), height);
-        nodePane.resizeRelocate(x + width - iconWidth, y, iconWidth, height);
+        double suffixWidth = Math.min(iconWidth, suffixWidth());
+        if (suffixWidth > 0) suffix.resizeRelocate(x + width - iconWidth, y, suffixWidth, height);
+        nodePane.resizeRelocate(x + width - iconWidth + suffixWidth, y, iconWidth - suffixWidth, height);
     }
 
     @Override
