@@ -115,5 +115,4 @@
 .titled-pane-ui.titled-pane-ui-property:ui-base {
     property-divider: border-color;
     property-hover: shallow-color;
-    property-focus: main-color;
 }

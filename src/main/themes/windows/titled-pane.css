@@ -138,5 +138,4 @@
 .titled-pane-ui.titled-pane-ui-property:ui-windows {
     property-divider: win-border-color;
     property-hover: win-hover-background-color;
-    property-focus: win-main-color;
 }

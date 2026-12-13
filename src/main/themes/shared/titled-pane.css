@@ -45,11 +45,6 @@
     -fx-background-color: property-hover !important;
 }
 
-.titled-pane-ui-property:focused > .title {
-    -fx-border-color: property-focus !important;
-    -fx-border-radius: 3;
-}
-
 .titled-pane-ui-property > .content {
     -fx-background-color: transparent !important;
     -fx-border-width: 0 !important;
