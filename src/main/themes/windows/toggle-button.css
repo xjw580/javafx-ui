@@ -108,6 +108,11 @@
     -fx-border-radius: 4;
 }
 
+.segmented-control-ui.segmented-control-ui-windows > .radio-button:selected,
+.segmented-control-ui:ui-windows > .radio-button:selected {
+    -fx-effect: null;
+}
+
 .segmented-control-ui.segmented-control-ui-tiny > .radio-button,
 .segmented-control-ui.segmented-control-ui-windows.segmented-control-ui-tiny > .radio-button,
 .segmented-control-ui:ui-windows.segmented-control-ui-tiny > .radio-button {

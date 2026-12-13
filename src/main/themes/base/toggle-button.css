@@ -87,39 +87,65 @@
 .segmented-control-ui.segmented-control-ui-base,
 .segmented-control-ui:ui-base {
     segment-foreground: -fx-text-base-color;
-    segment-hover: hover-color;
-    segment-pressed: effect-color;
-    segment-selected: main-color;
-    segment-selected-text: white;
-    -fx-background-color: white;
+    segment-hover: rgba(0, 0, 0, 0.1);
+    segment-pressed: segment-hover;
+    segment-selected: white;
+    segment-selected-text: -fx-text-base-color;
+    -fx-background-color: shallow-color;
     -fx-background-radius: 0;
     -fx-border-width: 0;
-    -fx-padding: 0;
-    -fx-spacing: 0;
+    -fx-padding: 2 4;
+    -fx-spacing: 4;
 }
 
 .segmented-control-ui > .radio-button,
 .segmented-control-ui.segmented-control-ui-base > .radio-button,
 .segmented-control-ui:ui-base > .radio-button {
-    -fx-padding: 7 14;
-    -fx-background-radius: 0;
-    -fx-border-radius: 0;
+    -fx-padding: 5 12;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+}
+
+.segmented-control-ui > .radio-button:selected,
+.segmented-control-ui.segmented-control-ui-base > .radio-button:selected,
+.segmented-control-ui:ui-base > .radio-button:selected {
+    -fx-effect: dropshadow(gaussian, rgba(128, 128, 128, 0.67), 5, 0, 1, 1);
+}
+
+.segmented-control-ui.segmented-control-ui-tiny,
+.segmented-control-ui.segmented-control-ui-base.segmented-control-ui-tiny,
+.segmented-control-ui:ui-base.segmented-control-ui-tiny {
+    -fx-padding: 1 3;
+    -fx-spacing: 2;
 }
 
 .segmented-control-ui.segmented-control-ui-tiny > .radio-button,
 .segmented-control-ui.segmented-control-ui-base.segmented-control-ui-tiny > .radio-button,
 .segmented-control-ui:ui-base.segmented-control-ui-tiny > .radio-button {
+    -fx-padding: 1 3;
+    -fx-background-radius: 3;
+    -fx-border-radius: 3;
+}
+
+.segmented-control-ui.segmented-control-ui-small,
+.segmented-control-ui.segmented-control-ui-base.segmented-control-ui-small,
+.segmented-control-ui:ui-base.segmented-control-ui-small {
     -fx-padding: 2 3;
+    -fx-spacing: 2;
 }
 
 .segmented-control-ui.segmented-control-ui-small > .radio-button,
 .segmented-control-ui.segmented-control-ui-base.segmented-control-ui-small > .radio-button,
 .segmented-control-ui:ui-base.segmented-control-ui-small > .radio-button {
-    -fx-padding: 4 7;
+    -fx-padding: 2 7;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
 }
 
 .segmented-control-ui.segmented-control-ui-big > .radio-button,
 .segmented-control-ui.segmented-control-ui-base.segmented-control-ui-big > .radio-button,
 .segmented-control-ui:ui-base.segmented-control-ui-big > .radio-button {
-    -fx-padding: 10 19;
+    -fx-padding: 8 18;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
 }
