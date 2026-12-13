@@ -136,22 +136,13 @@
 }
 
 .segmented-control-ui {
-    -fx-background-color: segment-surface;
-    -fx-background-radius: 6;
-    -fx-border-color: segment-border;
-    -fx-border-width: 1;
-    -fx-border-radius: 6;
-    -fx-padding: 1;
-    -fx-spacing: 1;
     -fx-alignment: center;
 }
 
 .segmented-control-ui > .radio-button {
     -fx-alignment: center;
     -fx-text-fill: segment-foreground;
-    -fx-padding: 5 13;
-    -fx-background-radius: 4;
-    -fx-border-radius: 4;
+    -fx-background-insets: 0;
     -fx-border-color: transparent;
     -fx-border-width: 1;
     -fx-border-insets: 0;
@@ -177,22 +168,10 @@
     -fx-text-fill: segment-selected-text;
 }
 
-.segmented-control-ui > .radio-button:focused {
+.segmented-control-ui > .radio-button:focus-visible {
     -fx-border-color: segment-selected;
 }
 
-.segmented-control-ui > .radio-button:selected:focused {
+.segmented-control-ui > .radio-button:selected:focus-visible {
     -fx-border-color: segment-selected-text;
-}
-
-.segmented-control-ui-tiny > .radio-button {
-    -fx-padding: 0 4;
-}
-
-.segmented-control-ui-small > .radio-button {
-    -fx-padding: 2 8;
-}
-
-.segmented-control-ui-big > .radio-button {
-    -fx-padding: 8 20;
 }
