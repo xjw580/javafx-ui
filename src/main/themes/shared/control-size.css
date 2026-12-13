@@ -141,6 +141,7 @@
 
 .segmented-control-ui > .radio-button {
     -fx-alignment: center;
+    -fx-label-padding: 0;
     -fx-text-fill: segment-foreground;
     -fx-background-insets: 0;
     -fx-border-color: transparent;
