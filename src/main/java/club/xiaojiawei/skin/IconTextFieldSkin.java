@@ -63,12 +63,15 @@ public class IconTextFieldSkin extends TextFieldSkin {
     protected void setSuffix(Node node) {
         if (suffix != null) getChildren().remove(suffix);
         suffix = node;
-        if (node != null) getChildren().add(node);
+        if (node != null) {
+            node.setManaged(false);
+            getChildren().add(node);
+        }
         getSkinnable().requestLayout();
     }
 
     private double suffixWidth() {
-        return suffix != null && suffix.isManaged() ? snapSizeX(suffix.prefWidth(-1)) : 0;
+        return suffix != null && suffix.isVisible() ? snapSizeX(suffix.prefWidth(-1)) : 0;
     }
 
     private double iconWidth() {

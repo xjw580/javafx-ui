@@ -30,7 +30,7 @@ public class NumberFieldSkin extends IconTextFieldSkin {
         unit.setMouseTransparent(true);
         unit.textProperty().bind(numberField.unitProperty());
         unit.visibleProperty().bind(unit.textProperty().isNotEmpty());
-        unit.managedProperty().bind(unit.visibleProperty());
+        registerChangeListener(numberField.unitProperty(), observable -> numberField.requestLayout());
         setSuffix(unit);
     }
 
