@@ -12,6 +12,7 @@
     <StylePage
             notificationManager="${notificationManager}"
             baseStyleClasses="btn-ui" baseIntroduce="ToggleButton也可以用；通过全局主题切换查看不同风格"
+            styleStyleClasses="btn-ui-tool" styleIntroduce="工具按钮，适用于 Button 和 ToggleButton"
             sizeStyleClasses="btn-ui-small,btn-ui-big"
             colorStyleClasses="btn-ui-normal,btn-ui-success,btn-ui-warn,btn-ui-error,btn-ui-normal-3d,btn-ui-warn-3d,btn-ui-error-3d">
         <baseShowChildren>
@@ -20,6 +21,20 @@
                 <graphic><CopyLabel text="恐妻家" copyText="btn-ui" notificationManager="${notificationManager}"/></graphic>
             </Button>
         </baseShowChildren>
+        <styleShowChildren>
+            <HBox alignment="CENTER_LEFT" spacing="4">
+                <Button styleClass="btn-ui, btn-ui-tool, btn-ui-small" text="−" accessibleText="缩小">
+                    <tooltip><Tooltip text="缩小"/></tooltip>
+                </Button>
+                <Label text="100%"/>
+                <Button styleClass="btn-ui, btn-ui-tool, btn-ui-small" text="+" accessibleText="放大">
+                    <tooltip><Tooltip text="放大"/></tooltip>
+                </Button>
+                <Separator orientation="VERTICAL" maxHeight="16"/>
+                <ToggleButton styleClass="btn-ui, btn-ui-tool, btn-ui-small" text="网格" selected="true"/>
+                <Button styleClass="btn-ui, btn-ui-tool, btn-ui-small" text="重置" disable="true"/>
+            </HBox>
+        </styleShowChildren>
         <sizeShowChildren>
             <Button styleClass="btn-ui, btn-ui-small">
                 <tooltip><Tooltip text="btn-ui, btn-ui-small"/></tooltip>

@@ -213,3 +213,11 @@
 .btn-ui:ui-base.btn-ui-big {
     -fx-padding: 11 20 !important;
 }
+
+.btn-ui.btn-ui-tool,
+.btn-ui.btn-ui-tool.btn-ui-base,
+.btn-ui.btn-ui-tool:ui-base {
+    tool-hover: shallow-color;
+    tool-pressed: hover-color;
+    tool-accent: main-color;
+}

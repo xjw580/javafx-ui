@@ -276,3 +276,11 @@
 .btn-ui:ui-windows.btn-ui-big {
     -fx-padding: 10 20 !important;
 }
+
+.btn-ui.btn-ui-tool,
+.btn-ui.btn-ui-tool.btn-ui-windows,
+.btn-ui.btn-ui-tool:ui-windows {
+    tool-hover: win-hover-background-color;
+    tool-pressed: win-pressed-background-color;
+    tool-accent: win-main-color;
+}

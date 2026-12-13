@@ -103,3 +103,28 @@
 .btn-ui-error-3d:disabled {
     -fx-effect: none !important;
 }
+
+.btn-ui.btn-ui-tool {
+    -fx-background-color: transparent !important;
+    -fx-border-color: transparent !important;
+    -fx-effect: null !important;
+}
+
+.btn-ui.btn-ui-tool:hover {
+    -fx-background-color: tool-hover !important;
+}
+
+.btn-ui.btn-ui-tool:pressed,
+.btn-ui.btn-ui-tool:selected,
+.btn-ui.btn-ui-tool:focused:pressed,
+.btn-ui.btn-ui-tool:focused:selected {
+    -fx-background-color: tool-pressed !important;
+    -fx-text-fill: tool-accent !important;
+    -fx-effect: null !important;
+}
+
+.btn-ui.btn-ui-tool:focus-visible,
+.btn-ui.btn-ui-tool:focus-visible:pressed,
+.btn-ui.btn-ui-tool:focus-visible:selected {
+    -fx-effect: innershadow(gaussian, tool-accent, 1, 1, 0, 0) !important;
+}
