@@ -563,3 +563,42 @@
 .threshold-bar-ui:disabled {
     -fx-opacity: 0.5;
 }
+
+.property-section-ui {
+    -fx-text-fill: -fx-text-base-color;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.property-section-ui > .title {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0.65em 0.8em;
+    -fx-border-color: border-color transparent transparent transparent;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+
+.property-section-ui > .title > .text {
+    -fx-font-weight: bold;
+}
+
+.property-section-ui > .title > .arrow-button > .arrow {
+    -fx-background-color: -fx-text-base-color;
+    -fx-effect: null;
+    -fx-shape: "M 0 0 L 4 4 L 8 0 L 8 2 L 4 6 L 0 2 Z";
+}
+
+.property-section-ui > .title:hover {
+    -fx-background-color: shallow-color;
+}
+
+.property-section-ui:focused > .title {
+    -fx-border-color: main-color;
+    -fx-border-radius: 3;
+}
+
+.property-section-ui > .content {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 0.25em 0.8em 0.9em 0.8em;
+}
