@@ -13,3 +13,45 @@
     -fx-background-color: white !important;
     -fx-border-color: white !important;
 }
+
+.titled-pane-ui.titled-pane-ui-property {
+    -fx-alignment: CENTER_LEFT;
+    -fx-content-display: RIGHT;
+    -fx-graphic-text-gap: 10;
+    -fx-animated: false;
+}
+
+.titled-pane-ui-property > .title {
+    -fx-background-color: transparent !important;
+    -fx-background-insets: 0;
+    -fx-padding: 0.65em 0.8em;
+    -fx-border-color: property-divider transparent transparent transparent !important;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+
+.titled-pane-ui-property > .title > .text {
+    -fx-font-weight: bold;
+}
+
+.titled-pane-ui-property > .title > .arrow-button > .arrow {
+    -fx-background-color: -fx-text-base-color !important;
+    -fx-effect: null;
+    -fx-scale-shape: true !important;
+    -fx-shape: "M 0 0 L 4 4 L 8 0 L 8 2 L 4 6 L 0 2 Z" !important;
+}
+
+.titled-pane-ui-property > .title:hover {
+    -fx-background-color: property-hover !important;
+}
+
+.titled-pane-ui-property:focused > .title {
+    -fx-border-color: property-focus !important;
+    -fx-border-radius: 3;
+}
+
+.titled-pane-ui-property > .content {
+    -fx-background-color: transparent !important;
+    -fx-border-width: 0 !important;
+    -fx-padding: 0.25em 0.8em 0.9em 0.8em;
+}

@@ -132,3 +132,11 @@
     -fx-border-width: 1;
     -fx-effect: null;
 }
+
+.titled-pane-ui.titled-pane-ui-property,
+.titled-pane-ui.titled-pane-ui-property.titled-pane-ui-windows,
+.titled-pane-ui.titled-pane-ui-property:ui-windows {
+    property-divider: win-border-color;
+    property-hover: win-hover-background-color;
+    property-focus: win-main-color;
+}

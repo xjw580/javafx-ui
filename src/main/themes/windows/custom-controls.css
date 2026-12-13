@@ -591,45 +591,6 @@
     -fx-opacity: 0.5;
 }
 
-.property-section-ui {
-    -fx-text-fill: win-text-color;
-    -fx-alignment: CENTER_LEFT;
-}
-
-.property-section-ui > .title {
-    -fx-background-color: transparent;
-    -fx-background-insets: 0;
-    -fx-padding: 0.65em 0.8em;
-    -fx-border-color: win-border-color transparent transparent transparent;
-    -fx-border-width: 1;
-    -fx-cursor: hand;
-}
-
-.property-section-ui > .title > .text {
-    -fx-font-weight: bold;
-}
-
-.property-section-ui > .title > .arrow-button > .arrow {
-    -fx-background-color: win-text-color;
-    -fx-effect: null;
-    -fx-shape: "M 0 0 L 4 4 L 8 0 L 8 2 L 4 6 L 0 2 Z";
-}
-
-.property-section-ui > .title:hover {
-    -fx-background-color: win-hover-background-color;
-}
-
-.property-section-ui:focused > .title {
-    -fx-border-color: win-main-color;
-    -fx-border-radius: 3;
-}
-
-.property-section-ui > .content {
-    -fx-background-color: transparent;
-    -fx-border-width: 0;
-    -fx-padding: 0.25em 0.8em 0.9em 0.8em;
-}
-
 .thumbnail-strip-ui,
 .thumbnail-strip-ui > .viewport {
     -fx-background-color: transparent;

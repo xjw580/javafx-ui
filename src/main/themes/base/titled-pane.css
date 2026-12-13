@@ -109,3 +109,11 @@
 .titled-pane-ui > .title > .arrow-button > .arrow {
     -fx-background-insets: 0;
 }
+
+.titled-pane-ui.titled-pane-ui-property,
+.titled-pane-ui.titled-pane-ui-property.titled-pane-ui-base,
+.titled-pane-ui.titled-pane-ui-property:ui-base {
+    property-divider: border-color;
+    property-hover: shallow-color;
+    property-focus: main-color;
+}

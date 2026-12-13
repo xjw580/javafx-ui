@@ -12,7 +12,7 @@
             notificationManager="${notificationManager}"
             baseStyleClasses="titled-pane-ui"
             sizeStyleClasses="titled-pane-ui-big"
-            styleStyleClasses="titled-pane-ui-pure">
+            styleStyleClasses="titled-pane-ui-pure,titled-pane-ui-property">
         <baseShowChildren>
             <TitledPane text="TitledPane" styleClass="titled-pane-ui">
                 <StackPane prefHeight="100" prefWidth="100">
@@ -44,6 +44,19 @@
                         </graphic>
                     </CopyLabel>
                 </StackPane>
+            </TitledPane>
+            <TitledPane text="显示选项" styleClass="titled-pane-ui, titled-pane-ui-property">
+                <graphic>
+                    <CopyLabel notificationManager="${notificationManager}" copyText="titled-pane-ui, titled-pane-ui-property">
+                        <graphic>
+                            <CopyIco color="gray"/>
+                        </graphic>
+                    </CopyLabel>
+                </graphic>
+                <VBox spacing="8" prefWidth="110">
+                    <CheckBox text="显示网格" styleClass="check-box-ui"/>
+                    <CheckBox text="显示刻度" selected="true" styleClass="check-box-ui"/>
+                </VBox>
             </TitledPane>
         </styleShowChildren>
     </StylePage>
