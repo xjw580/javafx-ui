@@ -602,3 +602,48 @@
     -fx-border-width: 0;
     -fx-padding: 0.25em 0.8em 0.9em 0.8em;
 }
+
+.thumbnail-strip-ui,
+.thumbnail-strip-ui > .viewport {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.thumbnail-strip-ui .thumbnail-row > .radio-button {
+    -fx-padding: 4;
+    -fx-alignment: center;
+    -fx-content-display: top;
+    -fx-text-fill: -fx-text-base-color;
+    -fx-background-color: transparent;
+    -fx-border-color: border-color;
+    -fx-border-width: 2;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-cursor: hand;
+}
+
+.thumbnail-strip-ui .thumbnail-row > .radio-button > .radio {
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+}
+
+.thumbnail-strip-ui .thumbnail-row > .radio-button > .radio > .dot {
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+}
+
+.thumbnail-strip-ui .thumbnail-row > .radio-button:hover {
+    -fx-background-color: hover-color;
+}
+
+.thumbnail-strip-ui .thumbnail-row > .radio-button:selected {
+    -fx-background-color: shallow-color;
+    -fx-border-color: main-color;
+}
+
+.thumbnail-strip-ui .thumbnail-row > .radio-button:focused {
+    -fx-border-color: main-color, main-color;
+    -fx-border-width: 2, 1;
+    -fx-border-insets: 0, -3;
+    -fx-border-radius: 5, 7;
+}
