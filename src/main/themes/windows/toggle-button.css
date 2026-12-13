@@ -82,3 +82,15 @@
 .toggle-btn-ui:ui-windows.toggle-btn-ui-big {
     -fx-padding: 10 20 !important;
 }
+
+.segmented-control-ui,
+.segmented-control-ui.segmented-control-ui-windows,
+.segmented-control-ui:ui-windows {
+    segment-surface: win-background-color;
+    segment-border: win-border-color;
+    segment-foreground: win-text-color;
+    segment-hover: win-hover-background-color;
+    segment-pressed: win-pressed-background-color;
+    segment-selected: win-main-color;
+    segment-selected-text: win-selection-text-color;
+}

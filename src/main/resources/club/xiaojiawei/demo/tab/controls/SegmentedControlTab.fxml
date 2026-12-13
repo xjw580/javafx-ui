@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import club.xiaojiawei.controls.SegmentedControl?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.VBox?>
+<ScrollPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fitToWidth="true">
+    <VBox spacing="24" style="-fx-padding: 24">
+        <VBox spacing="12">
+            <Label text="分段选择" styleClass="title-three"/>
+            <Label text="点击或使用方向键切换选项。再次点击当前项保持选中。"/>
+            <SegmentedControl>
+                <RadioButton text="列表" selected="true"/>
+                <RadioButton text="网格"/>
+                <RadioButton text="详情"/>
+            </SegmentedControl>
+        </VBox>
+        <VBox spacing="12">
+            <Label text="紧凑尺寸与禁用项" styleClass="title-three"/>
+            <SegmentedControl styleClass="segmented-control-ui-small">
+                <RadioButton text="日"/>
+                <RadioButton text="周" selected="true"/>
+                <RadioButton text="月"/>
+                <RadioButton text="年" disable="true"/>
+            </SegmentedControl>
+        </VBox>
+    </VBox>
+</ScrollPane>

@@ -82,3 +82,15 @@
 .toggle-btn-ui:ui-base.toggle-btn-ui-big {
     -fx-padding: 11 20 !important;
 }
+
+.segmented-control-ui,
+.segmented-control-ui.segmented-control-ui-base,
+.segmented-control-ui:ui-base {
+    segment-surface: background-color;
+    segment-border: border-color;
+    segment-foreground: -fx-text-base-color;
+    segment-hover: hover-color;
+    segment-pressed: effect-color;
+    segment-selected: main-color;
+    segment-selected-text: white;
+}
