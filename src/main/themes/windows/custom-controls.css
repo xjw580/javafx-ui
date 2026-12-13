@@ -567,3 +567,26 @@
     -fx-background-color: win-hover-background-color;
     -fx-text-fill: win-main-color;
 }
+
+.threshold-bar-ui > .track {
+    -fx-background-color: win-border-color;
+    -fx-background-radius: 4;
+}
+
+.threshold-bar-ui > .fill {
+    -fx-background-color: win-main-color;
+    -fx-background-radius: 4;
+}
+
+.threshold-bar-ui:below-threshold > .fill {
+    -fx-background-color: derive(warn-deep-color, -12%);
+}
+
+.threshold-bar-ui > .marker {
+    -fx-background-color: win-text-color;
+    -fx-background-radius: 1;
+}
+
+.threshold-bar-ui:disabled {
+    -fx-opacity: 0.5;
+}

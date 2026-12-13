@@ -540,3 +540,26 @@
     -fx-background-color: white;
     -fx-text-fill: black;
 }
+
+.threshold-bar-ui > .track {
+    -fx-background-color: shallow-color;
+    -fx-background-radius: 4;
+}
+
+.threshold-bar-ui > .fill {
+    -fx-background-color: main-color;
+    -fx-background-radius: 4;
+}
+
+.threshold-bar-ui:below-threshold > .fill {
+    -fx-background-color: derive(warn-deep-color, -12%);
+}
+
+.threshold-bar-ui > .marker {
+    -fx-background-color: -fx-text-base-color;
+    -fx-background-radius: 1;
+}
+
+.threshold-bar-ui:disabled {
+    -fx-opacity: 0.5;
+}
