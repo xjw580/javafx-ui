@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import club.xiaojiawei.controls.RangeSlider?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<ScrollPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="club.xiaojiawei.demo.tab.controls.RangeSliderController" fitToWidth="true">
+    <VBox spacing="24" style="-fx-padding: 24" minWidth="0">
+        <VBox spacing="12">
+            <HBox alignment="CENTER_LEFT" spacing="12">
+                <Label text="双端点范围" styleClass="title-three"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label fx:id="rangeValues"/>
+            </HBox>
+            <Label text="拖动端点或点击轨道调整范围。按 Tab 切换端点，用方向键微调，Home 和 End 移至边界。"
+                   wrapText="true"/>
+            <RangeSlider fx:id="range" lowValue="20" highValue="70"/>
+        </VBox>
+        <VBox spacing="12">
+            <HBox alignment="CENTER_LEFT" spacing="12">
+                <Label text="渐变色带（trackPaint）" styleClass="title-three"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label fx:id="gradientValues"/>
+            </HBox>
+            <Label text="色带覆盖完整量程，选区外的颜色淡显。两个端点重合时，向左或向右拖动可重新分开。" wrapText="true"/>
+            <RangeSlider fx:id="gradient" lowValue="35" highValue="85"
+                         trackPaint="linear-gradient(to right, #e1f5fe, #29b6f6, #1565c0)"/>
+        </VBox>
+        <VBox spacing="12">
+            <HBox alignment="CENTER_LEFT" spacing="12">
+                <Label text="色相跨零（wrapAround）" styleClass="title-three"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label fx:id="hueValues"/>
+            </HBox>
+            <Label text="起点大于终点时，选区从起点延伸到 360°，再从 0° 延伸到终点。" wrapText="true"/>
+            <RangeSlider fx:id="hue" max="360" wrapAround="true" lowValue="330" highValue="30"
+                         trackPaint="linear-gradient(to right, red, yellow, lime, cyan, blue, magenta, red)"/>
+        </VBox>
+    </VBox>
+</ScrollPane>
