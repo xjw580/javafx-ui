@@ -107,7 +107,10 @@
 
 .slider-ui:focused > .thumb,
 .slider-ui.slider-ui-windows:focused > .thumb,
-.slider-ui:ui-windows:focused > .thumb {
+.slider-ui:ui-windows:focused > .thumb,
+.slider-ui > .thumb:focused,
+.slider-ui.slider-ui-windows > .thumb:focused,
+.slider-ui:ui-windows > .thumb:focused {
     -fx-effect: innershadow(gaussian, slider-focus-color, 1, 1, 0, 0);
 }
 
@@ -125,6 +128,12 @@
 .slider-ui:ui-windows:disabled > .track,
 .slider-ui:ui-windows:disabled > .thumb {
     -fx-background-color: win-disabled-color;
+}
+
+.slider-ui:disabled .range-bar,
+.slider-ui.slider-ui-windows:disabled .range-bar,
+.slider-ui:ui-windows:disabled .range-bar {
+    -fx-fill: win-disabled-color;
 }
 
 .slider-ui:disabled > .thumb,

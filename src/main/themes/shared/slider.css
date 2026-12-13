@@ -1,5 +1,9 @@
 /* Shared sizes and semantic modifiers. */
 
+.range-slider-ui .range-bar {
+    -fx-fill: slider-color;
+}
+
 .slider-ui-small > .track {
     -fx-padding: 1.5;
 }

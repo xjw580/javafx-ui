@@ -50,7 +50,8 @@
     -fx-background-color: slider-color, derive(slider-color, 85%);
 }
 
-.slider-ui:focused > .thumb {
+.slider-ui:focused > .thumb,
+.slider-ui > .thumb:focused {
     -fx-effect: dropshadow(gaussian, slider-color, 6, 0.25, 0, 0);
 }
 
@@ -60,7 +61,9 @@
 }
 
 .slider-ui.slider-ui-base:focused > .thumb,
-.slider-ui:ui-base:focused > .thumb {
+.slider-ui:ui-base:focused > .thumb,
+.slider-ui.slider-ui-base > .thumb:focused,
+.slider-ui:ui-base > .thumb:focused {
     -fx-effect: dropshadow(gaussian, slider-focus-color, 6, 0.25, 0, 0);
 }
 
@@ -121,6 +124,11 @@
     -fx-background-color: slider-color, white;
     -fx-background-insets: 0, 2;
     -fx-background-radius: 20;
+}
+
+.slider-ui.slider-ui-base:disabled .range-bar,
+.slider-ui:ui-base:disabled .range-bar {
+    -fx-fill: slider-color;
 }
 
 .slider-ui.slider-ui-base.slider-ui-small > .track,
